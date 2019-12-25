@@ -20,7 +20,7 @@ Markus on the HE forum asked if I could write a “how to guide” to use his Ta
 
 4. At this point your device should now be added into Hubitat, search for the device you added in the devices section of Hubitat then click on your device. In here you will see a list of commands and preferences for that device.
 
-5. Once Tasmota is flashed with the right firmware, the driver will configure the rest automagically for you, including the IP and port of Hubitat. Click on “configure” and the IP and port of Hubitat should be added. **Note**, once you “save preferences” in the driver they are set on the device. If they are not, just click “configure” again and they will be, this includes any Template or module set in the driver. if this doesn’t auto resolve your device then select “override ip”, “ip as network ID” and type in “10 to the update frequency”. Once completed click on “save preferences”.
+5. Once Tasmota is flashed with the right firmware, the driver will configure the rest automagically for you, including the IP and port of Hubitat. Click on “configure” and the IP and port of Hubitat should be added. **Note**, once you “save preferences” in the driver they are set on the device. If they are not, just click “configure” again and they will be, this includes any Template or module settings in the driver. if this doesn’t auto resolve your device then select “override ip”, “ip as network ID”. **Note**: type in “10 to the update frequency” if using temperature sensors etc. Once completed click on “save preferences”.
 
 6. You should be able to go into Hubitat now and click the on/off button to see if it’s working. If your using bulbs, temp sensors etc or other devices then those settings should now be displayed too.
 
