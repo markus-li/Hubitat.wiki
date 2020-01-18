@@ -14,7 +14,7 @@ Markus on the HE forum asked if I could write a “how to guide” to use his Ta
 
 1. Once you have installed Tasmota Connect click on “add user app”:
 
-2. You will then be presented with the option to select Tasmota Connect in your list of apps.
+2. You will then be presented with the option to select [Tasmota Connect](https://raw.githubusercontent.com/markus-li/Hubitat/release/apps/expanded/tasmota-connect-expanded.groovy) in your list of apps.
 
 3. Select “manually add device” and select the device you would like to install. **Note**: You will have to load the driver you’d like to run first into Hubitat otherwise it will error, you can find out how to add drivers [here](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Drivers) and you can find markus other drivers [here](https://github.com/markus-li/Hubitat/tree/master/drivers/expanded).  Once this is completed click on “save”. **Note**: the discovery devices option is broken but this will be worked on in the future. Once fixed this documentation will be updated to reflect that. **Note**: if your device isn’t supported yet by markus then head to the bottom of this page for further information about generic drivers with templates.
 
