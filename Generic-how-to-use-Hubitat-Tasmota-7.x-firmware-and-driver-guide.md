@@ -2,7 +2,9 @@ Markus on the HE forum asked if I could write a “how to guide” to use his Ta
 
 # How to install the Hubitat specific firmware onto your device
 
-1. Download the firmware from [here](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/7.1.2) and flash your device first using Tasmota-minimal.bin then Tasmota-hubitat.bin. Note: if you have temp sensors etc then you will need to use the tasmota-sensors-hubitat.bin file. **Note**: if you using a Tuya device then I highly suggest checking out [this](https://www.youtube.com/watch?v=dyUyewiKpRA&t=11s) youtube video for Tuya Convert 2.0 which is a non-solder method of flashing OTA.
+0. If you are using TuyaConvert, to be safe, use the firmware that comes with TuyaConvert first. Then when the device boots up, run "reset 5" in the console and continue with step 1.
+
+1. Do this AFTER TuyaConvert, or START here if you do it over TTL. Download the firmware from [here](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/7.1.2) and flash your device first using Tasmota-minimal.bin then Tasmota-hubitat.bin. Note: if you have temp sensors etc then you will need to use the tasmota-sensors-hubitat.bin file. **Note**: if you using a Tuya device then I highly suggest checking out [this](https://www.youtube.com/watch?v=dyUyewiKpRA&t=11s) youtube video for Tuya Convert 2.0 which is a non-solder method of flashing OTA.
 
 2. Once you have flashed to Tasmota-hubitat.bin (or the tasmota-sensors.hubitat.bin) file you will need to find its new IP on your network so check your router and then type that IP into your browser, once resolved click on “configuration”. **Note:** at this point the following configurations in this section are deemed optional but I have called them out anyways so people can follow along if they run into any issues and need to validate.
 
