@@ -16,3 +16,6 @@ Tasmota for Hubitat Elevation is the first holistic approach to integrating Tasm
 6. **T4HE** synchronizes key information with Tasmota such as device name and time zone. 
 7. **T4HE** exposes many useful Tasmota attributes such as uptime, Wifi, module, presence and power stats (if available) in a consistent manner across all devices.
 8. **T4HE** is an extensible model that supports the addition of specialized drivers that operate under the same parent driver for a consistent overall experience. These specialized drivers are for use with less common devices such as sensors, curtains, power monitoring etc. Many of these drivers have already been developed and are available for download.
+***
+## [--> Continue to T4HE Requirements](https://github.com/markus-li/Hubitat/wiki/T4HE-Requirements)
+***
