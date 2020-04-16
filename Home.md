@@ -1,2 +1,2 @@
-#Tasmota for Hubitat Elevation!
+# Tasmota for Hubitat Elevation
 
