@@ -1,5 +1,4 @@
-# Tasmota for Hubitat Elevation (T4HE)
-## Introduction
+# Introduction
 Many people who enter the realm of Home Automation do so by initially purchasing a few cheap bulbs or plugs. Early success leads to further purchases and consumers soon find themselves with a variety of apps on their phones such as SmartLife, Kasa, eWeLink, IFTTT and others on their phones and tablets.
 
 It’s about this time that consumers start to realize that having all these disparate systems really makes home automation challenging. Integrations between these systems are usually cloud based, often challenging to integrate, slow and have significant security concerns.
