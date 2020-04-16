@@ -1,5 +1,5 @@
 ## Tasmota for Hubitat
-[Topic 1](http://www.cnn.com)\
+[Introduction to T4HE]https://github.com/markus-li/Hubitat/wiki/Introduction-to-Tasmota-for-Hubitat-Elevation-(T4HE)\
 Page 2\
 Page 3\
 
