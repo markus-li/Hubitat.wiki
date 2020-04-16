@@ -4,9 +4,9 @@
 [Installation](https://github.com/markus-li/Hubitat/wiki/T4HE-Installation)\
 [Installing Devices](https://github.com/markus-li/Hubitat/wiki/Installing-Tasmota-Devices-into-Hubitat-Elevation)\
 [Expanded Drivers](https://github.com/markus-li/Hubitat/wiki/Using-Expanded-Drivers)\
-[Troubleshooting](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)\
+[Troubleshooting](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)
 
 ## Tasmota Topics
 [Tasmota Docs](https://tasmota.github.io/docs/#/)\
 [Tasmota Firmware for HE](https://github.com/markus-li/Hubitat/wiki/Generic-how-to-use-Hubitat-Tasmota-7.x-firmware-and-driver-guide)\
-[Flash with TuyaConvert](https://tasmota.github.io/docs/Tuya-Convert)\
+[Flash with TuyaConvert](https://tasmota.github.io/docs/Tuya-Convert)
