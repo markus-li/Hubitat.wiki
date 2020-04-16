@@ -1,0 +1,21 @@
+Tasmota for Hubitat Elevation greatly simplifies the installation and configuration of Tasmota devices by using a Universal driver model. This Universal Parent driver will automatically select an appropriate child driver from those already installed. The architecture of the Parent driver model allows it to leverage pre-existing generic child drivers that know nothing about Tasmota.
+But there are devices with additional capabilities beyond those available via generic child drivers.  Take for example a plug vs a plug with power monitoring. The graphic below shows the difference in capabilities between the two configurations.
+
+![Expanded vs Generic Driver capabilities](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-1.jpg)
+
+Bottom line, if you have a device that has enhanced capabilities, you will need an expanded driver to get more than the basics. A list of expanded drivers can be found here: [https://github.com/markus-li/Hubitat/tree/development/drivers/expanded](https://github.com/markus-li/Hubitat/tree/development/drivers/expanded)
+Installing an expanded driver is very easy. After you locate the driver that you need you simply repeat the process that you used when you installed the **Tasmota Universal Driver for Hubitat** earlier in these instructions. There are two methods, either cut and paste the code or locate the “**importURL:**” near the top of the file and use the Import function. Both methods generate the same result.
+Once the new driver is installed you will be able to see it in the list of drivers as shown below.
+
+![Expanded vs Generic Driver capabilities](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-2.jpg)
+
+## Applying an Expanded Driver
+If you are installing a new Tasmota device that is not already in HE you do not have to do anything special.  Simply install the new device as you normally would. The Universal Parent driver will automatically install the expanded driver if it is available.  If it is not available, it will use one of the generic drivers instead.
+If you wish to change the driver on a device from basic to expanded it is very easy to do.  Simply go “Devices” in HE and select the child driver that you wish to change.  Scroll down to Device Information and change the Type to the appropriate Tasmota driver under the user section as shown below.
+
+![Applying and Expanded Driver](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-3.jpg)
+
+Click on **Save Device** and you are done. You should now be able to see the expanded capabilities show up within the device.
+
+
+
