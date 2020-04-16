@@ -65,6 +65,10 @@ As you add devices you will notice that the list of **Configured Devices** at th
 Note: You can quickly rename or delete a device by clicking on the device name, such as “**Basement Acenx 1**” to get the screen shown below. 
 ![Configure Devices - Installed Device List](https://github.com/markus-li/Hubitat/blob/development/images/t4he-install-devices-12.jpg)
 
+***
+## [--> Continue to Using Expanded Drivers](https://github.com/markus-li/Hubitat/wiki/Using-Expanded-Drivers)
+***
+
 
 
 
