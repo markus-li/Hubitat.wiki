@@ -1,4 +1,3 @@
-# Requirements
 You will need the following in order to get started with Tasmota Manager for Habitat.
 1. A Tasmota device running Tasmota 7.1.2 or later. If you do not wish to use the Hubitat version of Tasmota you can skip to item 2.
  
