@@ -17,5 +17,9 @@ If you wish to change the driver on a device from basic to expanded it is very e
 
 Click on **Save Device** and you are done. You should now be able to see the expanded capabilities show up within the device.
 
+***
+## [--> Continue to Troubleshooting and Support](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)
+***
+
 
 
