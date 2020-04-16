@@ -1,3 +1,3 @@
 # Introducing Tasmota on Hubitat Elevation!
-![Tasmota Footer](/development/images/footer.png)
+![Tasmota Footer](/Hubitat/blob/development/images/footer.png)
 
