@@ -9,7 +9,8 @@ Note: **T4HE** offers Tasmota firmware with Hubitat enhancements which confers s
 * [Tasmota with Hubitat enhancements version 8.1.0](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/8.1.0)
 
 In each case download both the tasmota-minimal-XXX.bin and tasmota-hubitat-XXX.bin. Read the specific installation notes on each link. Upgrading to these versions follows the same process you have used for used for prior Tasmota upgrades. First you upgrade to tasmota-minimal, after install and reboot you will upgrade to tasmota-hubitat-xxx.bin.
-If the upgrade is successful you will see something like this at the bottom of the main screen.
+If the upgrade is successful you will see something like this at the bottom of the main screen.\
+![Tasmota with Hubitat firmware footer](https://github.com/markus-li/Hubitat/blob/development/images/1-tasmota-hubitat-firmware-footer.jpg)
  
 2) A Hubitat Elevation hub with software version 2.1.7 or later.  Check your version in Hubitat Elevation via Settings\Hub Details.
 
