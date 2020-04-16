@@ -1,4 +1,4 @@
-## Tasmota for Hubitat
+## Tasmota for Hubitat Elevation
 [Topic 1](http://www.cnn.com)\
 Page 2\
 Page 3\
