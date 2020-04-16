@@ -16,3 +16,6 @@ If the upgrade is successful you will see something like this at the bottom of t
 3) Tasmota for Hubitat Elevation (**T4HE**) code.  You can find the current release of Tasmota for Hubitat Elevation (**T4HE**) [here](https://github.com/markus-li/Hubitat/blob/development/apps/expanded/tasmota-device-handler-expanded.groovy) on Github. You do not need to download this in advance. The installation section includes an import URL to simplify things.
 
 4) Tasmota Universal Driver code.  You can find a copy Tasmota Universal Parent Driver [here](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-parent-expanded.groovy) on Github. You do not need to download this in advance. The installation section includes an import URL to simplify things.
+***
+## [--> Continue to T4HE Installation](https://github.com/markus-li/Hubitat/wiki/T4HE-Installation)
+***
