@@ -51,6 +51,10 @@ Changing the emulation setting will cause the device to reboot.
 ### Device TimeZone
 All Tasmota devices will automatically have their TimeZone configured to match the Hubitat hub.  This ensures that power stats for “Today” or “yesterday” reflect local time vs UTC time. This is also convenient when observing Console messages on the Tasmota webpage. 
 
+***
+## [--> Continue to Installing Tasmota Devices into Hubitat Elevation](https://github.com/markus-li/Hubitat/wiki/Installing-Tasmota-Devices-into-Hubitat-Elevation)
+***
+
 
 
 
