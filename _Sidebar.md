@@ -4,9 +4,9 @@
 [Installation](https://github.com/markus-li/Hubitat/wiki/T4HE-Installation)\
 [Installing Devices](https://github.com/markus-li/Hubitat/wiki/Installing-Tasmota-Devices-into-Hubitat-Elevation)\
 [Expanded Drivers](https://github.com/markus-li/Hubitat/wiki/Using-Expanded-Drivers)\
-[Troubleshooting](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)
+[Troubleshooting](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)\
 
 ## Tasmota Topics
-Page 1\
+[Tasmota Firmware for Hubitat](https://github.com/markus-li/Hubitat/wiki/Generic-how-to-use-Hubitat-Tasmota-7.x-firmware-and-driver-guide)\
 Page 2\
-Page 3
+Page 3\
