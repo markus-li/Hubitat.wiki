@@ -3,8 +3,8 @@ You will need the following in order to get started with Tasmota Manager for Hab
  
 Note: **T4HE** offers Tasmota firmware with Hubitat enhancements which confers several advantages. Most importantly the Hubitat version ensures that any changes that occur directly on the Tasmota device (from an external source such as web page, buttons or sensors) will be immediately reflected in Hubitat. This is not true using standard Tasmota firmware.  Secondly, using the Hubitat version provides a faster communication method and increases responsiveness of the device.  If you wish to use the Hubitat enhanced Tasmota you can them here. Using these is recommended but not required.`
 
-* [Tasmota with Hubitat enhancements version 7.1.2](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/7.1.2)\
-* [Tasmota with Hubitat enhancements version 7.2.0](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/7.2.0)\
+* [Tasmota with Hubitat enhancements version 7.1.2](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/7.1.2)
+* [Tasmota with Hubitat enhancements version 7.2.0](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/7.2.0)
 * [Tasmota with Hubitat enhancements version 8.1.0](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/8.1.0)
 
 In each case download both the tasmota-minimal-XXX.bin and tasmota-hubitat-XXX.bin. Read the specific installation notes on each link. Upgrading to these versions follows the same process you have used for used for prior Tasmota upgrades. First you upgrade to tasmota-minimal, after install and reboot you will upgrade to tasmota-hubitat-xxx.bin.
