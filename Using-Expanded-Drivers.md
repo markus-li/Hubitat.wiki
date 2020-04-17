@@ -1,6 +1,6 @@
 Tasmota for Hubitat Elevation greatly simplifies the installation and configuration of Tasmota devices by using a Universal driver model. This Universal Parent driver will automatically select an appropriate child driver from those already installed. The architecture of the Parent driver model allows it to leverage pre-existing generic child drivers that know nothing about Tasmota.
 
-But there are devices with additional capabilities beyond those available via generic child drivers.  Take for example a plug vs a plug with power monitoring. The graphic below shows the difference in capabilities between the two configurations.
+But there are devices with additional capabilities beyond those available via generic child drivers.  Take for example a standard plug vs a plug with power monitoring. The graphic below shows the difference in capabilities between the two configurations.
 
 ![Expanded vs Generic Driver capabilities](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-1.jpg)
 
@@ -10,11 +10,11 @@ Installing an expanded driver is very easy. After you locate the driver that you
 We will look at two common examples of using an expanded driver, the power monitoring plug and the sensor device.
 
 ## The Power Monitoring Plug
-Power monitoring plugs are relatively cheap and offer a great deal of utility for the price. With Tasmota installed you can see information on the power consumption of the plugged in device. The picture below shows an active Sonoff S31 which controls a gutter heater cable (it maintains a path for meltwater in the winter and prevent ice dams).
+Power monitoring plugs are relatively cheap and offer a great deal of utility for the price. With Tasmota installed you can see information on the power consumption of the plugged in device. The picture below shows an active **Sonoff S31** which controls a gutter heater cable (it maintains a path for meltwater in the winter and prevent ice dams).
 
 ![Power Monitoring](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-4b.jpg)
 
-If you do not see power information displayed on the main page of your device, then you probably do not have the right template installed. Until Tasmota recognizes the power monitoring capabilities of the device these will not be accessible in Hubitat.\
+If you do not see power information displayed on the main page of your Tasmota device then you probably do not have the right template installed. Until Tasmota recognizes the power monitoring capabilities of the device these will not be accessible in Hubitat.\
 Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Power Monitoring is located [here:](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy)
 `https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy`
 
@@ -35,12 +35,11 @@ Some Tasmota devices have sensors attached to them. In order to access the prope
 In the case of the TH16 it should look something like this.\
 ![Temperature\Humidity Display](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-5.jpg)
 
-If Tasmota does not display the values from the sensors like that shown above, then the Tasmota in not configured correctly. Check you have the appropriate device Template configured and check the Module Configuration for GPIO14. Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Sensor Devices is located [here:](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy)`https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy`
-The current version of the expanded driver supports these sensors: Temperature, Humidity, Pressure, Illuminance, Motion and Water.
-Once you have installed the driver you can proceed to install the new device using the **Tasmota Device Manager** located in **Apps**. In the case of a Sonoff TH16 the various parts of the installed driver look like this.
-![Sonoff TH16 Driver Parts](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-6.jpg)
+If Tasmota does not display the values from the sensors like those shown above, then the Tasmota in not configured correctly. Check you have the appropriate device Template configured and check the Module Configuration for GPIO14. Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Sensor Devices is located [here:](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy)`https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy`
 
-**Note:** In the case of sensors the child driver is named after the type of sensor that is reported by Tasmota, in this case an SI7021.
+The current version of the expanded driver supports these sensors: Temperature, Humidity, Pressure, Illuminance, Motion and Water.
+Once you have installed the driver you can proceed to install the new device using the **Tasmota Device Manager** located in **Apps**. In the case of a **Sonoff TH16** the various parts of the installed driver look like this after installation.
+![Sonoff TH16 Driver Parts](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-6.jpg) **Note:** In the case of sensors the child driver is named after the type of sensor that is reported by Tasmota, in this case an SI7021.
 
 ***
 ## [--> Continue to Troubleshooting and Support](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)
