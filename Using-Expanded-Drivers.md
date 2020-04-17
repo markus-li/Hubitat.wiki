@@ -12,7 +12,7 @@ We will look at two common examples of using an expanded driver, the power monit
 ## The Power Monitoring Plug
 Power monitoring plugs are relatively cheap and offer a great deal of utility for the price. With Tasmota installed you can see information on the power consumption of the plugged in device. The picture below shows an active Sonoff S31 which controls a gutter heater cable (it maintains a path for meltwater in the winter and prevent ice dams).
 
-![Power Monitoring](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-4.jpg)
+![Power Monitoring](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-4b.jpg)
 
 If you do not see power information displayed on the main page of your device, then you probably do not have the right template installed. Until Tasmota recognizes the power monitoring capabilities of the device these will not be accessible in Hubitat.\
 Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Power Monitoring is located [here:](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy)
