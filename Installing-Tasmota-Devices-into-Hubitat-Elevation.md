@@ -13,7 +13,7 @@ For this example, we will install a single device, so click on Manually Install 
 ![Tasmota Device Manager Main Screen](https://github.com/markus-li/Hubitat/blob/development/images/t4he-install-devices-2.jpg)
 
 5) Now click **Next** to create the device and you will get a confirmation screen as shown below.
-The device will probably flash or click as it is reset and configured, this is normal.
+The device will probably flash or click as it is reset and configured, this is normal.  
 
 ![Tasmota Device Manager - Action Completed](https://github.com/markus-li/Hubitat/blob/development/images/t4he-install-devices-3.jpg)
 
@@ -48,13 +48,16 @@ In this example, Autodiscover found five devices.  To install a device, simply s
 
 In most cases you won’t need to change either the Device Type or the Device Configuration. In a later section we will cover using alternatives to the generic device driver.
 Now enter a **Device Label** and click **Next**.  (If your Tasmota device has a password you will need to enter that.)
-Within a few seconds you will notified that the process has been complete.
-Click **Next** again and you will be returned to the main page. 
+Within a few seconds the following screen will notify you that the process has been completed. 
+
+![New Device - Parent Driver Details](https://github.com/markus-li/Hubitat/blob/development/images/t4he-install-devices-3b.jpg)
+Now you can click on **Add Next Device** to process another device in the Autodiscover list. Or you can click on **Done** to go to the Tasmota Device Manager main screen.
+
 If we go to the **Device List** and do a browser refresh it will show the newly created device with two child devices. In this case it is a dual outlet power strip.
 
 ![Devices - Newly Added Device](https://github.com/markus-li/Hubitat/blob/development/images/t4he-install-devices-9.jpg)
 
-Note that the 4 other discovered devices remain in the Autodiscover list.  If you wish to process another of the discovered devices simply click on Discover Devices (using SSDP) again and you will be presented with a list of the remaining discovered devices.
+Note that the 4 other discovered devices remain in the Autodiscover list.  If you wish to come back and process another of the discovered devices simply click on Discover Devices (using SSDP) again and you will be presented with a list of the remaining discovered devices.
 
 ![Autodiscover - Remaining Devices List](https://github.com/markus-li/Hubitat/blob/development/images/t4he-install-devices-10.jpg)
 
