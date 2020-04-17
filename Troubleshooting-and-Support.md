@@ -2,7 +2,7 @@ While **T4HE** has proven to be a robust and reliable platform during Beta testi
 ### Child Drivers
 When a new Tasmota device is created it is the job of the Universal Parent Driver to query the Tasmota hardware to determine its nature and install the most appropriate child driver.  All Tasmota devices in **T4HE** will have a parent driver and at least one child driver. In the example below you can see that no child driver has been created.
 
-![Broken Driver - No Child](https://github.com/markus-li/Hubitat/blob/development/images/t4he-troubleshooting-support-1.jpg)
+![Broken Driver - No Child](images/t4he-troubleshooting-support-1.jpg)
 
 The first step to correct this problem is to open the parent driver and click on the **Configure** command.  This causes the parent driver to query the Tasmota hardware, determine the most appropriate driver and create the child device. If all is successful it should look something like this after you do a refresh of your browser.
 
