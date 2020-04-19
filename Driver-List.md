@@ -1,4 +1,3 @@
-## Driver List 
 These are the currently available drivers (updated: 2020-04-19):
 
 **Parent Device Drivers**
