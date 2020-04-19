@@ -41,6 +41,35 @@ The current version of the expanded driver supports these sensors: Temperature, 
 Once you have installed the driver you can proceed to install the new device using the **Tasmota Device Manager** located in **Apps**. In the case of a **Sonoff TH16** the various parts of the installed driver look like this after installation.
 ![Sonoff TH16 Driver Parts](https://github.com/markus-li/Hubitat/blob/development/images/t4he-expanded-drivers-6.jpg) **Note:** In the case of sensors the child driver is named after the type of sensor that is reported by Tasmota, in this case an SI7021.
 
+## Driver List 
+These are the currently available drivers (updated: 2020-04-19):
+
+**Parent Device Drivers**
+
+| Name | RAW | Version | Comment |
+| --- | --- | --- | --- |
+| [Universal Parent](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-parent-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-parent-expanded.groovy) | v1.0.1.0419Tb | |
+
+**Child Device Drivers**
+
+| Name | RAW | Version | Comment |
+| --- | --- | --- | --- |
+| [Universal Bulb/Light (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-bulb-light-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-bulb-light-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal CT/RGB/RGB+CW+WW (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-ct-rgb-cw-ww-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-ct-rgb-cw-ww-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Curtain (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-curtain-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-curtain-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Dimmer (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-dimmer-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-dimmer-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Fan Control (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-fancontrol-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-fancontrol-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Metering Bulb/Light (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-metering-bulb-light-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-metering-bulb-light-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Metering Dimmer (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-metering-dimmer-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-metering-dimmer-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Metering Plug/Outlet (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Multi Sensor (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Plug/Outlet (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-plug-outlet-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-plug-outlet-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Switch as Contact Sensor (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-switch-as-contact-sensor-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-switch-as-contact-sensor-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Switch as Motion Sensor (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-switch-as-motion-sensor-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-switch-as-motion-sensor-child-expanded.groovy) | v1.0.1.0419Tb | | |
+| [Universal Switch as Water Sensor (Child)](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-switch-as-water-sensor-child-expanded.groovy) | [RAW](https://raw.githubusercontent.com/markus-li/Hubitat/development/drivers/expanded/tasmota-universal-switch-as-water-sensor-child-expanded.groovy) | v1.0.1.0419Tb | | |
+
+
+
 ***
 ## [--> Continue to Troubleshooting and Support](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)
 ***
