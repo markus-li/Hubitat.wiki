@@ -5,7 +5,7 @@ Click on **Tasmota Device Manager** to start it. It will look like this.
 
 ## Using the Manual Install Method
 For this example, we will install a single device, so click on Manually Install Device
-1) Leave** Device Type** and **Device Configuration** at their default values.
+1) Leave **Device Type** and **Device Configuration** at their default values.
 2) Enter the **IP address** of the device.
 3) Enter the **Device Label** you wish to use.
 4) If your Tasmota device has a **password** enter it here. Your screen should look something like this:
@@ -29,11 +29,11 @@ The **Child Driver** pertains to control of a device capability, such as a bulb 
  
 ![New Device - Child Driver Details](https://github.com/markus-li/Hubitat/wiki/images/t4he-install-devices-6.jpg)
 
-Try out your new device by turning it on/off and adjusting its other properties.  If you used the Hubitat version of Tasmota you should be able to adjust the device via the Tasmota webpage and see the change happen immediately in Hubitat.
+Try out your new device by turning it on/off and adjusting its other properties. If you used the Hubitat version of Tasmota you should be able to adjust the device via its Tasmota webpage and see the change happen immediately in Hubitat.
 
 ## Using AutoDetect to Find and Add Devices
-If you don’t know the IP address of a Tasmota Device you can use AutoDetect to find it as long as you have Hue Bridge Emulation enabled on the Tasmota device. If you are using the Hubitat version of Tasmota this option will be enabled by default. If you are using the standard version of Tasmota this option will be disabled by default.
-To start, go to **Apps** and scroll down to** Tasmota Device Manager** if it is not visible.  
+If you don’t know the IP address of a Tasmota Device you can use AutoDetect to find it as long as you have Hue Bridge Emulation enabled on the Tasmota device. If you are using the Hubitat version of Tasmota this option will be enabled by default if you executed the "reset 5" command after flashing the firmware. If you are using the standard version of Tasmota this option will be disabled by default.
+To start, go to **Apps** and scroll down to **Tasmota Device Manager** if it is not visible.  
 Click on **Tasmota Device Manager** to start it.
 Select **Discover Devices (Using SSDP)**
 Tasmota Device Manager will now send SSDP requests to the network and wait for devices to respond. 
