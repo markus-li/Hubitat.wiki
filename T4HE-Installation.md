@@ -43,7 +43,7 @@ When you install a new Tasmota device using the Tasmota Device Manager you will 
 Before you start naming devices consider how you would like things to be grouped in the device list as well as in the various HE device pickers. If you have used room names in many of your other devices you probably want to continue doing that so that all “Kitchen” devices will be listed sequentially for example.
 
 ### AutoDiscovery
-Tasmota Device Manager supports Autodiscover of Tasmota devices on the network using the SSDP protocol.  For this to work you must enable Hue Bridge emulation in Tasmota. You can do this by going to Configuration and then Configure Other. If you have installed Tasmota with Hubitat enhancements this will be automatically enabled.
+Tasmota Device Manager supports Autodiscover of Tasmota devices on the network using the SSDP protocol.  For this to work you must enable Hue Bridge emulation in Tasmota. You can do this by going to the device's web interface by typing its IP address in a web browser and then going to the "Configuration" and then "Configure Other" menus. If you have installed Tasmota with Hubitat enhancements this will be automatically enabled.
 
 ![Tasmota Device Manager Installation Complete](https://github.com/markus-li/Hubitat/wiki/images/t4he-installation-7.jpg)
 
