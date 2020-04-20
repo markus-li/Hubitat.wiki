@@ -6,7 +6,7 @@ But there are devices with additional capabilities beyond those available via ge
 
 Bottom line, if you have a device that has enhanced capabilities, you will need an expanded driver to get more than the basics. A list of expanded drivers can be found [here:](https://github.com/markus-li/Hubitat/tree/development/drivers/expanded) `https://github.com/markus-li/Hubitat/tree/development/drivers/expanded`
 
-Installing an expanded driver is very easy. After you locate the driver that you need you simply repeat the process that you used when you installed the **Tasmota Universal Driver for Hubitat** earlier in these instructions. There are two methods, either cut and paste the code or locate the “**importURL:**” near the top of the file and use the **Import** function. Both methods generate the same result.
+Installing an expanded driver is very easy. After you locate the driver that you need, you will need to add the driver code to HE by simply repeating the process that you used when you installed the **Tasmota Universal Driver for Hubitat** earlier in these instructions. There are two methods, either cut and paste the code or locate the “**importURL:**” near the top of the file and use the **Import** function. Both methods generate the same result.
 We will look at two common examples of using an expanded driver, the power monitoring plug and the sensor device.
 
 ## The Power Monitoring Plug
@@ -21,9 +21,8 @@ Once the Tasmota device is working as expected you can proceed to install the ex
 Once the new driver is installed you will be able to see it in the list of drivers as shown below.
 ![Installed Expanded Driver](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-2.jpg)
 
-
 ## Applying an Expanded Driver
-If you are installing a new Tasmota device that is not already in HE you do not have to do anything special.  Simply install the new device as you normally would. The Universal Parent driver will automatically install the expanded driver if it is available.  If it is not available, it will use one of the generic drivers instead.
+If you are installing a new Tasmota device that is not already in HE you do not have to do anything special.  Simply install the new device as you normally would. The Universal Parent driver will automatically install the expanded driver if it is available. If it is not available, it will use one of the generic drivers instead.
 If you wish to change the driver on a device from basic to expanded it is very easy to do.  Simply go **Devices** in HE and select the child driver that you wish to change.  Scroll down to **Device Information** and change the **Type** to the appropriate Tasmota driver under the user section as shown below.
 
 ![Applying and Expanded Driver](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-3.jpg)
@@ -31,9 +30,10 @@ If you wish to change the driver on a device from basic to expanded it is very e
 Click on **Save Device** and you are done. You should now be able to see the expanded capabilities show up within the device.
 
 ## Tasmota Sensor Devices
-Some Tasmota devices have sensors attached to them. In order to access the properties of these sensors we need to have the correct configuration. In this example the device is a **Sonoff TH16** (TH means Temperature\Humidity). As with the power monitoring plug we must first ensure that the Sonoff is correctly configured and displaying the information gathered from the sensors.
-In the case of the TH16 it should look something like this.\
-![Temperature\Humidity Display](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-5.jpg)
+Some Tasmota devices have sensors attached to them. In order to access the properties of these sensors we need to have the correct configuration. In this example the device is a **Sonoff TH16** (TH means Temperature\Humidity). As with the power monitoring plug we must first ensure that the Sonoff device is correctly configured and displaying the information gathered from the sensors.
+In the case of the TH16 its Tasmota web interface should look something like this:\
+![Temperature\Humidity Display](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-5.jpg)\
+Remember, the device's web interface can be accessed by entering its IP address in a web browser or by clicking on the IP address in T4HE.
 
 If Tasmota does not display the values from the sensors like those shown above, then the Tasmota in not configured correctly. Check you have the appropriate device Template configured and check the Module Configuration for GPIO14. Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Sensor Devices is located [here:](https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy)`https://github.com/markus-li/Hubitat/blob/development/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy`
 
