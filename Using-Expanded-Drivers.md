@@ -30,7 +30,7 @@ If you wish to change the driver on a device from basic to expanded it is very e
 Click on **Save Device** and you are done. You should now be able to see the expanded capabilities show up within the device.
 
 ## Tasmota Sensor Devices
-Some Tasmota devices have sensors attached to them. In order to access the properties of these sensors we need to have the correct configuration. In this example the device is a **Sonoff TH16** (TH means Temperature\Humidity). As with the power monitoring plug we must first ensure that the Sonoff device is correctly configured and displaying the information gathered from the sensors.
+Some Tasmota devices have sensors attached to them. In order to access the properties of these sensors, we need to have the correct configuration. In this example the device is a **Sonoff TH16** (TH means Temperature\Humidity). As with the power monitoring plug we must first ensure that the Sonoff device is correctly configured and displaying the information gathered from the sensors.
 In the case of the TH16 its Tasmota web interface should look something like this:\
 ![Temperature\Humidity Display](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-5.jpg)\
 Remember, the device's web interface can be accessed by entering its IP address in a web browser or by clicking on the IP address in T4HE.
@@ -44,6 +44,9 @@ Once you have installed the driver you can proceed to install the new device usi
 ## Driver List 
 For a complete list of all available drivers go to [Driver List](https://github.com/markus-li/Hubitat/wiki/Driver-List).
 
+## Device Templates
+Some devices require a specific device template.  If your device is supported by Tasmota, its template can be found [here](https://templates.blakadder.com/index.html).
+ 
 ***
 ## [--> Continue to Troubleshooting and Support](https://github.com/markus-li/Hubitat/wiki/Troubleshooting-and-Support)
 ***
