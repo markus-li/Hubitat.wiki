@@ -15,11 +15,12 @@ The first step is to enable logging on the device in question.
 2. Locate the preferences section and make sure **Enable Debug Logging** is enabled.
 3. Open another browser window and select **Logs** within HE.
 4. Now repeat the device command that caused the initial problem.
-5. To limit the display of information to just the device in question click the specific device among those listed at the top of the screen.
+5. To limit the display of information to just the device in question click the specific device among those listed at the top of the screen or on the device's ID on the left (dev:173 in the screenshot below).
 
-![Example Log File](https://github.com/markus-li/Hubitat/wiki/images/t4he-troubleshooting-support-3.jpg)
+    ![Example Log File](https://github.com/markus-li/Hubitat/wiki/images/t4he-troubleshooting-support-3.jpg)
 
-In the above example the error was caused by some mal-formed JSON caused by an invalid MQTT grouptopic of “”. Changing Grouptopic to any valid string solved the problem.
+    In the above example the error was caused by some mal-formed JSON caused by an invalid MQTT grouptopic of the items within the quotation marks (“”). Changing Grouptopic to any valid string solved the problem.
+
 6. Now submit this information along with a description of the problem to the Hubitat Community forum at [https://community.hubitat.com/c/support](https://community.hubitat.com/c/support).  Don’t forget to turn logging back off when you are done.
 
 This concludes the first documentation release of Tasmota for Hubitat Elevation.
