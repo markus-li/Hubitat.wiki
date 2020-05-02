@@ -31,4 +31,8 @@ If you want to have a new devices added to the Device Configuration dropdown. Th
 9. **"You are awfully sarcastic, I don't like you"** - That's ok, I don't need you to
 10. **"Are you serious with the FAQ?"** - Kind of, I like input and CONSTRUCTIVE criticism, behave and this remains fun for us all.
 
-(thank you thomas.c.howard on the HE forum for the original FAQ this one was based on) 
+(thank you thomas.c.howard on the HE forum for the original FAQ this one was based on)
+
+***
+## [--> Continue to T4HE Requirements](https://github.com/markus-li/Hubitat/wiki/T4HE-Requirements)
+***
