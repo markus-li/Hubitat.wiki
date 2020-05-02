@@ -9,7 +9,7 @@ Tasmota for Hubitat Elevation is the first holistic approach to integrating Tasm
 5. **T4HE** exposes many useful Tasmota attributes such as uptime, Wifi, module, presence and power stats (if available) in a consistent manner across all devices.
 
 ## Quick Links
-* To get a device ready with the correct firmware: [Generic 7.x/8.x firmware and driver flash guide](https://github.com/markus-li/Hubitat/wiki/Generic-how-to-use-Hubitat-Tasmota-7.x-firmware-and-driver-guide) and also the [Tuya Convert Guide](https://tasmota.github.io/docs/Tuya-Convert/) including [Tuya Convert YouTube Guide] (https://www.youtube.com/watch?v=dt5-iZc4_qU&t)
+* To get a device ready with the correct firmware: [Generic 7.x/8.x firmware and driver flash guide](https://github.com/markus-li/Hubitat/wiki/Generic-how-to-use-Hubitat-Tasmota-7.x-firmware-and-driver-guide) and also the [Tuya Convert Guide](https://tasmota.github.io/docs/Tuya-Convert/) including [Tuya Convert YouTube Guide](https://www.youtube.com/watch?v=dt5-iZc4_qU&t)
 * [Installing T4HE on HE](https://github.com/markus-li/Hubitat/wiki/T4HE-Installation)
 
 ## Issues
