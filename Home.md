@@ -34,5 +34,5 @@ If you want to have a new devices added to the Device Configuration dropdown. Th
 (thank you thomas.c.howard on the HE forum for the original FAQ this one was based on)
 
 ***
-## [--> Continue to T4HE Requirements](https://github.com/markus-li/Hubitat/wiki/T4HE-Requirements)
+## [--> Continue to Introduction to T4HE](https://github.com/markus-li/Hubitat/wiki/Introduction-to-Tasmota-for-Hubitat-Elevation-(T4HE))
 ***
