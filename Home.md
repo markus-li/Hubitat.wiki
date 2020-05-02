@@ -1,6 +1,6 @@
 # Tasmota for Hubitat Elevation
 
-# Introduction
+# Overview
 Tasmota for Hubitat Elevation is the first holistic approach to integrating Tasmota devices to Hubitat in a consistent and approachable way. Developed by a professional developer with a Master in Computer Science, it offers an unprecedented level of integration between two very powerful platforms, Tasmota and Hubitat. Tasmota for Hubitat Elevation (aka **T4HE**) offers the following advantages, among others:
 1. **T4HE** will automatically discover all the attributes of a device and configure child drivers for each device. For example, a power outlet with two separate switches will each get its own child device that can be turned on/off independently. T4HE takes all the guesswork out of device driver selection by doing all the work for you.
 2. **T4HE** performs a presence check on Tasmota devices. This “presence” attribute indicator is accessible in Hubitat and could be used to generate events, actions or alerts if a device goes offline.
