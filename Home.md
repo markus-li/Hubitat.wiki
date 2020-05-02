@@ -20,9 +20,9 @@ Tasmota for Hubitat Elevation is the first holistic approach to integrating Tasm
 If you want to have a new devices added to the Device Configuration dropdown. Then find the device in [Tasmota Template Repository](https://templates.blakadder.com/all.html) and if it's not there yet, add it. When you have the direct link to the device, report the name of the device and the link on the community release thread and the device will probably be added.
 
 ## Roadmap
-* MARKUS TO ENTER INFORMATION HERE
-* MARKUS TO ENTER INFORMATION HERE
-* MARKUS TO ENTER INFORMATION HERE
+* [built, testing] MARKUS TO ENTER INFORMATION HERE
+* [in development] MARKUS TO ENTER INFORMATION HERE
+* [proof of concept] MARKUS TO ENTER INFORMATION HERE
 
 ## FAQ
 1. **"Your idea is stupid and slow and I don't like it"** - Don't use the code
