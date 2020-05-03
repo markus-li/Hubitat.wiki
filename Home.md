@@ -1,4 +1,4 @@
-<img src="https://i.ibb.co/SV845Jf/T4HE.jpg" alt="T4HE"/>
+<img src="https://github.com/markus-li/Hubitat/wiki/images/T4HE.jpg" alt="T4HE"/>
 
 # Tasmota for Hubitat Elevation
 
