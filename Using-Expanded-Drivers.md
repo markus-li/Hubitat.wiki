@@ -4,7 +4,7 @@ But there are devices with additional capabilities beyond those available via ge
 
 ![Expanded vs Generic Driver capabilities](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-1.jpg)
 
-Bottom line, if you have a device that has enhanced capabilities, you will need an expanded driver to get more than the basics. A list of expanded drivers can be found [here:](https://github.com/markus-li/Hubitat/tree/release/drivers/expanded) `https://github.com/markus-li/Hubitat/tree/release/drivers/expanded`
+Bottom line, if you have a device that has enhanced capabilities, you will need an expanded driver to get more than the basics. A list of expanded drivers can be found [here](https://github.com/markus-li/Hubitat/wiki/Driver-List).
 
 Installing an expanded driver is very easy. After you locate the driver that you need, you will need to add the driver code to HE by simply repeating the process that you used when you installed the **Tasmota Universal Driver for Hubitat** earlier in these instructions. There are two methods, either cut and paste the code or locate the “**importURL:**” near the top of the file and use the **Import** function. Both methods generate the same result.
 We will look at two common examples of using an expanded driver, the power monitoring plug and the sensor device.
