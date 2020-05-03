@@ -15,7 +15,7 @@ Tasmota for Hubitat Elevation is the first holistic approach to integrating Tasm
 * [Installing T4HE on HE](https://github.com/markus-li/Hubitat/wiki/T4HE-Installation)
 
 ## Issues
-* Please visit the [community release thread](https://community.hubitat.com/t/release-tasmota-7-x-8-x-firmware-for-hubitat-tuya-sonoff-and-other-drivers/29368) for help and to show your appreciation.
+* Please visit the [community release thread](https://community.hubitat.com/t/release-tasmota-for-he-auto-detecting-tasmota-drivers-tasmota-firmware-7-x-8-x-for-he-for-use-with-tuya-sonoff-and-other-esp-devices/39322) for help and to show your appreciation.
 * All future features and issues are tracked in [Issues](https://github.com/markus-li/Hubitat/issues).
 
 ## New devices
