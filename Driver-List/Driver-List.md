@@ -1,4 +1,4 @@
-These are the currently available drivers (updated: 2020-05-03):
+These are the currently available drivers (updated: 2020-05-04):
 
 **Tasmota Parent Device Drivers**
 
