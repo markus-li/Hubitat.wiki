@@ -15,8 +15,8 @@ Power monitoring plugs are relatively cheap and offer a great deal of utility fo
 ![Power Monitoring](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-4b.jpg)
 
 If you do not see power information displayed on the main page of your Tasmota device then you probably do not have the right template installed. Until Tasmota recognizes the power monitoring capabilities of the device these will not be accessible in Hubitat.\
-Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Power Monitoring is located [here:](https://github.com/markus-li/Hubitat/blob/release/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy)
-`https://github.com/markus-li/Hubitat/blob/release/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy`
+Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Power Monitoring is located [here:](https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy)
+`https://raw.githubusercontent.com/markus-li/Hubitat/release/drivers/expanded/tasmota-universal-metering-plug-outlet-child-expanded.groovy`
 
 Once the new driver is installed you will be able to see it in the list of drivers as shown below.
 ![Installed Expanded Driver](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-2.jpg)
@@ -35,7 +35,7 @@ In the case of the TH16 its Tasmota web interface should look something like thi
 ![Temperature\Humidity Display](https://github.com/markus-li/Hubitat/wiki/images/t4he-expanded-drivers-5.jpg)\
 Remember, the device's web interface can be accessed by entering its IP address in a web browser or by clicking on the IP address in T4HE.
 
-If Tasmota does not display the values from the sensors like those shown above, then the Tasmota in not configured correctly. Check you have the appropriate device Template configured and check the Module Configuration for GPIO14. Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Sensor Devices is located [here:](https://github.com/markus-li/Hubitat/blob/release/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy)`https://github.com/markus-li/Hubitat/blob/release/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy`
+If Tasmota does not display the values from the sensors like those shown above, then the Tasmota in not configured correctly. Check you have the appropriate device Template configured and check the Module Configuration for GPIO14. Once the Tasmota device is working as expected you can proceed to install the expanded driver for it. The expanded driver for Sensor Devices is located [here:](https://raw.githubusercontent.com/markus-li/Hubitat/blob/release/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy)`https://raw.githubusercontent.com/markus-li/Hubitat/blob/release/drivers/expanded/tasmota-universal-multi-sensor-child-expanded.groovy`
 
 The current version of the expanded driver supports these sensors: Temperature, Humidity, Pressure, Illuminance, Motion and Water.
 Once you have installed the driver you can proceed to install the new device using the **Tasmota Device Manager** located in **Apps**. In the case of a **Sonoff TH16** the various parts of the installed driver look like this after installation.
