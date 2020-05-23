@@ -10,5 +10,6 @@
 
 ## Tasmota Topics
 [Tasmota Docs](https://tasmota.github.io/docs/#/)\
-[Tasmota Firmware for HE](https://github.com/markus-li/Hubitat/wiki/Generic-how-to-use-Hubitat-Tasmota-v8.3.1-firmware-and-driver-guide)\
+[Tasmota Firmware Guide for HE](https://github.com/markus-li/Hubitat/wiki/Generic-how-to-use-Hubitat-Tasmota-v8.3.1-firmware-and-driver-guide)\
+[Tasmota Firmwares for HE](https://github.com/markus-li/Tasmota-Hubitat/releases/)\
 [Flash with TuyaConvert](https://tasmota.github.io/docs/Tuya-Convert)
