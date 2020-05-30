@@ -9,12 +9,12 @@ NOTE: this procedure assumes Tasmota 8.1.0 or later version, which is a default 
 
 2. After TuyaConvert process is finished, when the device boots up, login to web interface and run "reset 5" in the console.  
 
-1. Do this AFTER TuyaConvert, or START here if you do it over TTL. Download the 8.3.1 firmware from [here](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/v8.3.1) and flash your device first using tasmota-minimal-8.3.1.bin then tasmota-hubitat-8.3.1.bin. <br/>
+1. Do this AFTER TuyaConvert, or START here if you do it in the Tasmota web interface. Download the 8.3.1 firmware from [here](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/v8.3.1) and flash your device first using tasmota-minimal-8.3.1.bin then tasmota-hubitat-8.3.1.bin. If you are ALREADY on version 8.3.1 you can use tasmota-hubitat-8.3.1.bin.gz directly. When using TTL you don't need to flash Minimal first.<br/>
 **Note:** if you have temp sensors etc then you will need to use the tasmota-sensors-hubitat-8.3.1.bin file. 
 
 2. Once you have flashed to Tasmota-hubitat-8.3.1.bin (or the tasmota-sensors.hubitat-8.3.1.bin) file you will need to find its new IP on your network so check your router and then type that IP into your browser, once resolved click on “configuration”. <br/>
 
-3. If you came from a firmware which was NOT made for HE, at this point, run the command "reset 5" in the console, again.
+3. If you came from a firmware which was NOT made for HE, at this point, run the command "reset 5" in the console, again. Not running "reset 5" may leave your device in an unpredictable state.
 **Note:** at this point the following configurations in this section are deemed optional but I have called them out anyways so people can follow along if they run into any issues and need to validate.
 
 4. Click on “Hubitat / Smartthings enable” and “Hue bridge” then click “save”.
