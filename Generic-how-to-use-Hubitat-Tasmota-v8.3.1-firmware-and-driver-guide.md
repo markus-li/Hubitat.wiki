@@ -2,12 +2,14 @@ Markus on the HE forum asked if I could write a “how to guide” to use his Ta
 
 NOTE: this procedure assumes Tasmota 8.1.0 or later version, which is a default supported by current release of TuyaConvert. Please double check firmware versions before flashing.
 
+SONOFF DIY Mode: To flash using SONOFF DIY Mode, use the Lite release from the official Tasmota release and then upgrade to the HE release as described below.
+
 # How to install the Hubitat specific firmware onto your device
-
+If you are NOT using TuyaConvert, go to Step 3. For SONOFF DIY Mode, NEVER use Minimal builds.
 1. If you are using TuyaConvert, to be safe, use the firmware that comes with TuyaConvert first "Tasmota v8.1.x.x (wifiman)". <br/>
-**Note**: if you using a Tuya device then I highly suggest checking out [this](https://www.youtube.com/watch?v=dt5-iZc4_qU) youtube video for Tuya Convert 2.0 which is a non-solder method of flashing OTA.
+**Note**: if you are using a Tuya device then I highly suggest checking out [this](https://www.youtube.com/watch?v=dt5-iZc4_qU) youtube video for Tuya Convert 2.0 which is a non-solder method of flashing OTA.
 
-2. After TuyaConvert process is finished, when the device boots up, login to web interface and run "reset 5" in the console.  
+2. After the TuyaConvert process is finished, when the device boots up, login to web interface and run "reset 5" in the console.  
 
 1. Do this AFTER TuyaConvert, or START here if you do it in the Tasmota web interface. Download the 8.3.1 firmware from [here](https://github.com/markus-li/Tasmota-Hubitat/releases/tag/v8.3.1) and flash your device first using tasmota-minimal-8.3.1.bin then tasmota-hubitat-8.3.1.bin. If you are ALREADY on version 8.3.1 you can use tasmota-hubitat-8.3.1.bin.gz directly. When using TTL you don't need to flash Minimal first.<br/>
 **Note:** if you have temp sensors etc then you will need to use the tasmota-sensors-hubitat-8.3.1.bin file. 
