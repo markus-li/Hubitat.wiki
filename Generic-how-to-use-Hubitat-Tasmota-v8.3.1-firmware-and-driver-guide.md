@@ -1,4 +1,4 @@
-Markus on the HE forum asked if I could write a “how to guide” to use his Tasmota Hubitat specific firmware and drivers within HE. First step is to head over to his Github repo it’s located here. In there you will find his app, drivers etc. The first thing you will want to do is click on the Tasmota connect app here. I am not going to talk you through how to install custom apps as that’s already well documented here but after this follow steps below.
+Markus on the HE forum asked if I could write a “how to guide” to use his Tasmota Hubitat specific firmware and drivers within HE. First step is to head over to his Github repo it’s located here. In there you will find his app, drivers etc. The first thing you will want to do is click on the Tasmota Device Manager app here. I am not going to talk you through how to install custom apps as that’s already well documented here but after this follow steps below.
 
 NOTE: this procedure assumes Tasmota 8.1.0 or later version, which is a default supported by current release of TuyaConvert. Please double check firmware versions before flashing.
 
@@ -25,9 +25,9 @@ If you are NOT using TuyaConvert, go to Step 3. For SONOFF DIY Mode, NEVER use M
 
 # How to load the app and drivers into Hubitat
 
-1. Once you have installed Tasmota Connect click on “add user app”:
+1. Once you have installed Tasmota Device Manager click on “add user app”:
 
-2. You will then be presented with the option to select [Tasmota Connect](https://raw.githubusercontent.com/markus-li/Hubitat/release/apps/expanded/tasmota-connect-expanded.groovy) in your list of apps.
+2. You will then be presented with the option to select [Tasmota Device Manager](https://raw.githubusercontent.com/markus-li/Hubitat/release/apps/expanded/tasmota-device-manager-expanded.groovy) in your list of apps.
 
 3. Select “manually add device” and select the device you would like to install. **Note**: You will have to load the driver you’d like to run first into Hubitat otherwise it will error, you can find out how to add drivers [here](https://docs.hubitat.com/index.php?title=How_to_Install_Custom_Drivers) and you can find markus other drivers [here](https://github.com/markus-li/Hubitat/tree/master/drivers/expanded).  Once this is completed click on “save”. **Note**: the discovery devices option is broken but this will be worked on in the future. Once fixed this documentation will be updated to reflect that. **Note**: if your device isn’t supported yet by Markus then head to the bottom of this page for further information about generic drivers with templates.
 
